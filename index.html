@@ -73,38 +73,63 @@
     <h2>Publications</h2>
     <div class="pubs">
 
-      <div class="empty" style="padding: 22px 0;">
-        No publications yet — currently in preparation. Please check back, or feel free to email me for ongoing work.
-      </div>
+      <h3 class="pub-year">2026</h3>
 
-      <!--
-      ============================================================
-      TEMPLATE for adding a publication later.
-      Copy the markup below into <div class="pubs"> and remove the
-      .empty placeholder above when adding your first paper.
-
-      <div class="pub-block">
-        <h3>International</h3>
-        <div class="sub">Journal</div>
-        <div class="pub">
-          <div class="thumb">[ figure ]</div>
-          <div class="meta">
-            <p class="ttl">Paper title here</p>
-            <p class="authors"><b>S. W. Hwang</b>, Co-author A, Co-author B</p>
-            <p class="venue">Venue name &middot; Year</p>
-            <p class="desc">One-line summary.</p>
-            <p class="actions">
-              <a href="#">paper</a><a href="#">code</a><a href="#">demo</a>
-            </p>
-          </div>
+      <div class="pub-card">
+        <div class="pub-thumb">
+          <img src="images/papers/arxiv2026_artwork_protection.png" alt="PATINA: a protection recipe per artwork">
+        </div>
+        <div class="pub-body">
+          <p class="pub-title">How Well Is My Artwork Protected? Predicting and Tailoring Protection against Style Mimicry by Personalization</p>
+          <p class="pub-authors">
+            <span class="member">Jihye Kang*</span>, <span class="member">Jiwon Park*</span>, <b class="me">Sungwoo Hwang</b>, <a class="member" href="https://nmhkahn.github.io/">Namhyuk Ahn</a>
+          </p>
+          <p class="pub-venue">arXiv preprint:2611.22486</p>
+          <p class="pub-links"><a href="https://arxiv.org/abs/2611.22486">arXiv</a></p>
         </div>
       </div>
 
-      Notes:
-      - h3 values: "International" or "Domestic (Korea)"
-      - sub values: "Journal" or "Conference" or "Workshop"
-      - thumb can be plain text or an <img src="...">
-      ============================================================
+      <div class="pub-card">
+        <div class="pub-thumb pub-thumb-fit">
+          <img src="images/papers/ktcp2026_floorplan_pipeline.png" alt="Multi-agent pipeline with MIP optimization for floorplan generation">
+        </div>
+        <div class="pub-body">
+          <p class="pub-title">Automatic Residential Floorplan Generation Combining LLM Multi-Agent Pipeline and Mixed-Integer Programming</p>
+          <p class="pub-title-ko">LLM 다중 에이전트와 혼합정수계획법을 결합한 주거 평면도 자동 생성</p>
+          <p class="pub-authors">
+            <b class="me">Sungwoo Hwang</b>, <a class="member" href="https://sites.google.com/view/vcl-lab/members/current?authuser=0">In Kyu Park</a>, <a class="member" href="https://nmhkahn.github.io/">Namhyuk Ahn</a>
+          </p>
+          <p class="pub-venue">KIISE Transactions on Computing Practices, Vol. 32, No. 9, pp. 405&ndash;419 (in Korean)</p>
+          <p class="pub-links">
+            <a href="https://doi.org/10.5626/KTCP.2026.32.9.405">DOI</a>
+            <a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12989385">DBpia</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="pub-card">
+        <div class="pub-thumb pub-thumb-fit">
+          <img src="images/papers/kcc2026_floorplan_results.png" alt="Generated floorplans compared with Co-layout and Pure-LLM">
+        </div>
+        <div class="pub-body">
+          <p class="pub-title">An Integrated System of LLM Multi-Agent and Mixed-Integer Programming for Automatic Residential Floorplan Generation</p>
+          <p class="pub-title-ko">주거 평면도 자동 생성을 위한 LLM 다중 에이전트와 혼합정수계획법 통합 시스템</p>
+          <p class="pub-authors">
+            <b class="me">Sungwoo Hwang</b>, <a class="member" href="https://sites.google.com/view/vcl-lab/members/current?authuser=0">In Kyu Park</a>, <a class="member" href="https://nmhkahn.github.io/">Namhyuk Ahn</a>
+          </p>
+          <p class="pub-venue">Korea Computer Congress (KCC) 2026, pp. 1070&ndash;1072 (in Korean)</p>
+          <p class="pub-links"><a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929557">DBpia</a></p>
+        </div>
+      </div>
+
+      <p class="pub-note">* Equal contribution. Full list on <a href="https://scholar.google.com/citations?user=i7Y_G0UAAAAJ&amp;hl=en">Google Scholar</a>.</p>
+
+      <!--
+      TEMPLATE for adding a publication: copy one .pub-card above.
+      - Image thumbnail: put a 2.5:1 image in images/papers/ and use <div class="pub-thumb"><img ...></div>.
+      - Figure with a different aspect ratio: add pub-thumb-fit so the whole figure shows (no cropping).
+      - No figure yet: use <div class="pub-thumb pub-thumb-text"> with .tt-venue and .tt-topic spans.
+      - Add a new <h3 class="pub-year"> when the year changes.
       -->
 
     </div>
@@ -170,7 +195,7 @@
   <!-- Photos live on their own page — see misc.html -->
 
   <footer>
-    <span>Last updated September 2026</span>
+    <span>Last updated December 2026</span>
   </footer>
 
 </div>
